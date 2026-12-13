@@ -80,7 +80,7 @@ jobs:
 
     steps:
       - name: Checkout yt-dlp
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: yt-dlp/yt-dlp
           ref: ${{ inputs.yt_dlp_ref }}
